@@ -1,8 +1,8 @@
 {
-  "data_version": "20261224100634",
-  "url": "https://github.com/baldonidev/DailyDoseOfMagicData/releases/download/v20261224100634/cards.jsonl.gz",
-  "sets_url": "https://github.com/baldonidev/DailyDoseOfMagicData/releases/download/v20261224100634/sets.json",
-  "sha256": "d9e95fd9ac906cd4c9e463fd0020e2ce3c373305a98c35e396668da8c0d72e70",
-  "size": 10139790,
-  "commanders_url": "https://github.com/baldonidev/DailyDoseOfMagicData/releases/download/v20261224100634/commanders.json"
+  "data_version": "20261225100628",
+  "url": "https://github.com/baldonidev/DailyDoseOfMagicData/releases/download/v20261225100628/cards.jsonl.gz",
+  "sets_url": "https://github.com/baldonidev/DailyDoseOfMagicData/releases/download/v20261225100628/sets.json",
+  "sha256": "545d964caf4e75abfc4dfdba6b5318db7f052603714b9523ff02c5fada364c2a",
+  "size": 10139808,
+  "commanders_url": "https://github.com/baldonidev/DailyDoseOfMagicData/releases/download/v20261225100628/commanders.json"
 }
